@@ -5,6 +5,7 @@ import FilterBar from "./components/FilterBar";
 import AgentCard from "./components/AgentCard";
 import EmptyState from "./components/EmptyState";
 import Toast from "./components/Toast";
+import CommandsTab from "./components/CommandsTab";
 import { agents, categories } from "./data/agents";
 import useFavorites from "./hooks/useFavorites";
 import useTheme from "./hooks/useTheme";
@@ -13,6 +14,7 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState("all");
   const [toast, setToast] = useState("");
+  const [tab, setTab] = useState("agents");
 
   const { favorites, toggleFavorite } = useFavorites();
   const { theme, toggleTheme } = useTheme();
@@ -38,6 +40,8 @@ export default function App() {
       <Header theme={theme} onToggleTheme={toggleTheme} />
 
       <main className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+        <div className="mt-6 flex gap-2"><button onClick={() => setTab("agents")} className="rounded-lg border px-4 py-2 text-sm">الوكلاء</button><button onClick={() => setTab("commands")} className="rounded-lg border px-4 py-2 text-sm">الأوامر</button></div>
+        {tab === "commands" ? <CommandsTab /> : (<>
         <SearchBar query={query} onQueryChange={setQuery} />
 
         <FilterBar
@@ -70,6 +74,7 @@ export default function App() {
             ))}
           </section>
         )}
+        </>)}
       </main>
 
       <Toast message={toast} />
