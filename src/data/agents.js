@@ -27,6 +27,10 @@ export const agents = [
   { id: "crewai", name: "CrewAI", description: "منصة لبناء وإدارة فرق من وكلاء الذكاء الاصطناعي لأتمتة المهام.", category: "automation", url: "https://crewai.com/", icon: "👥", tags: ["إنجليزي", "وكلاء", "أتمتة"], featured: false },
   { id: "langchain-agents", name: "LangChain Agents", description: "إطار لبناء تطبيقات ووكلاء ذكاء اصطناعي يستخدمون أدوات وسياقات.", category: "automation", url: "https://www.langchain.com/", icon: "🦜", tags: ["إنجليزي", "وكلاء", "مطورون"], featured: false },
   { id: "huggingface-chat", name: "Hugging Face Chat", description: "مساعد محادثة مفتوح من Hugging Face يعتمد على نماذج مفتوحة.", category: "chat", url: "https://huggingface.co/chat/", icon: "🤗", tags: ["إنجليزي", "متعدد", "مفتوح المصدر"], featured: false },
+  { id: "lovable", name: "Lovable", description: "منصة تبني تطبيقات ويب كاملة من وصف نصي دون كتابة شيفرة.", category: "coding", url: "https://lovable.dev/", icon: "💜", tags: ["إنجليزي", "برمجة", "واجهات"], featured: false },
+  { id: "bolt-new", name: "Bolt", description: "أداة لإنشاء تطبيقات ويب وتشغيلها ونشرها مباشرة من المتصفح.", category: "coding", url: "https://bolt.new/", icon: "🔩", tags: ["إنجليزي", "برمجة", "نشر"], featured: false },
+  { id: "n8n", name: "n8n", description: "منصة مفتوحة المصدر لأتمتة سير العمل وبناء وكلاء ذكاء اصطناعي.", category: "automation", url: "https://n8n.io/", icon: "🔀", tags: ["إنجليزي", "أتمتة", "مفتوح المصدر"], featured: false },
+  { id: "runway", name: "Runway", description: "أدوات ذكاء اصطناعي لتوليد الفيديو والصور وتحريرها.", category: "images", url: "https://runwayml.com/", icon: "🎬", tags: ["إنجليزي", "فيديو", "صور"], featured: false },
 ];
 
 export const categoryLabels = Object.fromEntries(
